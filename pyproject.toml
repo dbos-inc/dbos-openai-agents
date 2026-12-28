@@ -25,8 +25,8 @@ dependencies = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/dbos-inc/dbos-openai"
-Repository = "https://github.com/dbos-inc/dbos-openai"
+Homepage = "https://github.com/dbos-inc/dbos-openai-agents"
+Repository = "https://github.com/dbos-inc/dbos-openai-agents"
 
 [dependency-groups]
 dev = [
