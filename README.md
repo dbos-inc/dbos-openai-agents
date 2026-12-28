@@ -2,6 +2,25 @@
 
 Durable execution for the [OpenAI Agents SDK](https://github.com/openai/openai-agents-python) using [DBOS](https://github.com/dbos-inc/dbos-transact-py).
 
+## Prerequisites
+
+- Python 3.10 or later
+- An OpenAI API key, exported as the `OPENAI_API_KEY` environment variable. The [OpenAI Agents SDK](https://openai.github.io/openai-agents-python/) reads this key when an agent runs.
+
+Set the variable for your current shell session (replace the placeholder with your own key):
+
+```powershell
+# Windows PowerShell
+$env:OPENAI_API_KEY = "sk-your-api-key-here"
+```
+
+```bash
+# Linux / macOS
+export OPENAI_API_KEY="sk-your-api-key-here"
+```
+
+Never commit a real key to source control.
+
 ## Installation
 
 ```bash
