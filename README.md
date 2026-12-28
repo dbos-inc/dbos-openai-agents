@@ -51,3 +51,27 @@ if __name__ == "__main__":
 
 `DBOSRunner.run()` is a drop-in replacement for `Runner.run()` with the same arguments.
 It must be called from within a `@DBOS.workflow()`.
+
+### Synchronous usage
+
+To run an agent from a synchronous workflow, use `DBOSRunner.run_sync()`, a drop-in replacement for `Runner.run_sync()`.
+Tools may be plain (non-async) functions annotated with `@DBOS.step()`.
+
+```python
+from agents import Agent, function_tool
+from dbos import DBOS
+from dbos_openai_agents import DBOSRunner
+
+@function_tool
+@DBOS.step()
+def get_weather(city: str) -> str:
+    """Get the weather for a city."""
+    return f"Sunny in {city}"
+
+agent = Agent(name="weather", tools=[get_weather])
+
+@DBOS.workflow()
+def run_agent(user_input: str) -> str:
+    result = DBOSRunner.run_sync(agent, user_input)
+    return str(result.final_output)
+```

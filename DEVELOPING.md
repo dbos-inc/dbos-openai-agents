@@ -1,4 +1,4 @@
-# Developing dbos-openai
+# Developing dbos-openai-agents
 
 ## Setup
 
@@ -49,5 +49,5 @@ This creates a git tag and `release/v{version}` branch, then pushes both.
 Publish from `main` to get an alpha version, then install with:
 
 ```bash
-pip install --pre dbos-openai
+pip install --pre dbos-openai-agents
 ```
